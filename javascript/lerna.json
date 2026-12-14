@@ -9,7 +9,7 @@
     },
     "version": {
       "allowBranch": [
-        "master",
+        "main",
         "feature/*"
       ]
     }
