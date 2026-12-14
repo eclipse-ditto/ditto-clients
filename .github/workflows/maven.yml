@@ -16,7 +16,7 @@ on:
       - 'java/**'
       - '.github/workflows/maven.yml'
     branches:
-      - master
+      - main
       - release-*
   
   # Enable manually triggering

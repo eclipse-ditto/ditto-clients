@@ -16,7 +16,7 @@ on:
       - 'javascript/**'
       - '.github/workflows/nodejs.yml'
     branches:
-      - master
+      - main
 
   # Run build for any PR
   pull_request:
